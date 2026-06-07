@@ -1,0 +1,12 @@
+build/
+*.o
+*.elf
+*.bin
+*.hex
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
